@@ -10,6 +10,22 @@ VIMediaCache use AVAssetResourceLoader to control AVPlayer download media data.
 
 `pod 'VIMediaCache'`
 
+### Swift Package Manager
+
+在 Xcode 中选择 **File > Add Packages…**，输入仓库地址：
+
+```
+https://github.com/feixue299/VIMediaCache.git
+```
+
+或者在 `Package.swift` 中添加依赖：
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/feixue299/VIMediaCache.git", branch: "master")
+]
+```
+
 ### Usage
 
 **Objective C**
